@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Login SITTA</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="login-box">
+      <h1> SITTA UT</h1>
+
+      <p class="text-login">Sistem Informasi Tiras dan Transaksi Bahan Ajar</p>
+
+      <hr />
+
+      <br />
+
+      <input type="text" id="email" placeholder="Masukkan Email" />
+
+      <br /><br />
+
+      <input type="password" id="password" placeholder="Masukkan Password" />
+
+      <br /><br />
+
+      <button onclick="login()" class="btn-login">LOGIN</button>
+
+      <br /><br />
+
+      <button
+        onclick="document.getElementById('lupa').style.display='block'"
+        class="btn-biasa"
+      >
+        Lupa Password
+      </button>
+
+      <button
+        onclick="document.getElementById('daftar').style.display='block'"
+        class="btn-biasa"
+      >
+        Daftar
+      </button>
+    </div>
+
+    <!-- MODAL LUPA PASSWORD -->
+
+    <div id="lupa" class="modal">
+      <div class="modal-content">
+        <span
+          class="close"
+          onclick="document.getElementById('lupa').style.display='none'"
+        >
+          &times;
+        </span>
+
+        <h2>🔑 Lupa Password</h2>
+
+        <p>Silakan hubungi admin SITTA.</p>
+      </div>
+    </div>
+
+    <!-- MODAL DAFTAR -->
+
+    <div id="daftar" class="modal">
+      <div class="modal-content">
+        <span
+          class="close"
+          onclick="document.getElementById('daftar').style.display='none'"
+        >
+          &times;
+        </span>
+
+        <h2>📝 Daftar Akun</h2>
+
+        <p>Fitur pendaftaran belum tersedia.</p>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

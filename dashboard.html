@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard SITTA</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body onload="greeting()">
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+    <div class="logo">
+         SITTA UT
+    </div>
+
+    <div class="menu">
+
+        <a href="stok.html">
+            Informasi Bahan Ajar
+        </a>
+
+        <a href="#">
+            Tracking Pengiriman
+        </a>
+
+        <!-- DROPDOWN -->
+
+        <div class="dropdown">
+
+            <button class="dropbtn">
+                Laporan ▼
+            </button>
+
+            <div class="dropdown-content">
+
+                <a href="#">
+                    Monitoring Progress DO Bahan Ajar
+                </a>
+
+                <a href="#">
+                    Rekap Bahan Ajar
+                </a>
+
+            </div>
+
+        </div>
+
+        <a href="#">
+            Histori Transaksi
+        </a>
+
+    </div>
+
+</div>
+
+<!-- CONTENT -->
+
+<div class="content">
+
+    <h2 id="greeting"></h2>
+
+    <h2>🔍 Tracking Pengiriman</h2>
+
+    <input type="text"
+    id="nomor"
+    placeholder="Masukkan Nomor Delivery Order">
+
+    <br><br>
+
+    <button onclick="tracking()" class="btn-cari">
+        Cari
+    </button>
+
+    <br><br>
+
+    <div id="hasil"></div>
+
+</div>
+
+<script src="js/data.js"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Informasi Stok Bahan Ajar</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body onload="tampilStok()">
+
+<!-- NAVBAR (SAMA SEPERTI DASHBOARD) -->
+<div class="navbar">
+
+    <div class="logo">
+         SITTA UT
+    </div>
+
+    <div class="menu">
+
+        <a href="stok.html" class="active">
+            Informasi Bahan Ajar
+        </a>
+
+        <a href="dashboard.html">
+            Tracking Pengiriman
+        </a>
+
+        <div class="dropdown">
+
+            <button class="dropbtn">
+                Laporan ▼
+            </button>
+
+            <div class="dropdown-content">
+
+                <a href="#">
+                    Monitoring Progress DO Bahan Ajar
+                </a>
+
+                <a href="#">
+                    Rekap Bahan Ajar
+                </a>
+
+            </div>
+
+        </div>
+
+        <a href="#">
+            Histori Transaksi
+        </a>
+
+    </div>
+
+</div>
+
+<!-- CONTENT -->
+
+<div class="content">
+
+    <h2 class="judul">📖 Informasi Stok Bahan Ajar 📖</h2>
+
+    <div id="daftarStok" class="card-container"></div>
+
+</div>
+
+<!-- BUTTON TAMBAH -->
+
+<button class="btn-plus" onclick="bukaPopup()">
+    +
+</button>
+
+<!-- POPUP -->
+
+<div id="popup" class="popup">
+
+    <div class="popup-content">
+
+        <h2>Tambah Stok</h2>
+
+        <input type="text" id="namaBarang" placeholder="Nama Barang">
+
+        <br><br>
+
+        <input type="number" id="stokBarang" placeholder="Jumlah Stok">
+
+        <br><br>
+
+        <button onclick="tambahStok()" class="btn-cari">
+            Simpan
+        </button>
+
+        <button onclick="tutupPopup()" class="btn-close">
+            Tutup
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

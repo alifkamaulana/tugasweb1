@@ -1,0 +1,659 @@
+body {
+  background-image: url("bglogin.jpg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  backdrop-filter: blur(5px);
+
+  font-family: Arial;
+
+  margin: 0;
+
+  background-color: #f1f1f1;
+}
+
+.navbar {
+  background-color: #005baa;
+
+  padding: 15px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.logo {
+  color: white;
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+  margin-left: 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+
+  margin: 10px;
+
+  padding: 10px;
+
+  border-radius: 5px;
+}
+
+.menu a:hover {
+  background-color: #003f7d;
+}
+
+.content {
+  background-color: white;
+
+  width: 700px;
+
+  margin: auto;
+
+  margin-top: 40px;
+
+  padding: 30px;
+
+  border-radius: 10px;
+
+  box-shadow: 0px 0px 10px gray;
+}
+
+input {
+  width: 90%;
+
+  padding: 10px;
+
+  border-radius: 5px;
+
+  border: 1px solid gray;
+}
+
+.btn-cari {
+  background-color: #005baa;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 20px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+.btn-cari:hover {
+  background-color: #003f7d;
+}
+
+.judul {
+  text-align: center;
+}
+
+#hasil {
+  background-color: #f5f5f5;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  text-align: left;
+}
+
+.login-box {
+  background-color: white;
+
+  width: 380px;
+
+  padding: 30px;
+
+  margin: auto;
+
+  margin-top: 80px;
+
+  border-radius: 15px;
+
+  text-align: center;
+
+  box-shadow: 0px 0px 15px gray;
+}
+
+h1 {
+  color: #007bff;
+}
+
+.text-login {
+  color: gray;
+
+  font-size: 14px;
+}
+
+input {
+  width: 90%;
+
+  padding: 12px;
+
+  border-radius: 8px;
+
+  border: 1px solid gray;
+}
+
+.btn-login {
+  width: 95%;
+
+  padding: 12px;
+
+  background-color: #007bff;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background-color: #0056b3;
+}
+
+.btn-biasa {
+  background-color: orange;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.btn-biasa:hover {
+  background-color: darkorange;
+}
+
+/* DROPDOWN */
+
+.dropdown {
+  display: inline-block;
+
+  position: relative;
+}
+
+.dropbtn {
+  background-color: #005baa;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
+
+.dropdown-content {
+  display: none;
+
+  position: absolute;
+
+  background-color: white;
+
+  min-width: 250px;
+
+  box-shadow: 0px 0px 10px gray;
+
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+
+  padding: 12px;
+
+  display: block;
+
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.modal {
+  display: none;
+
+  position: fixed;
+
+  z-index: 1;
+
+  left: 0;
+
+  top: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: white;
+
+  width: 300px;
+
+  padding: 20px;
+
+  margin: auto;
+
+  margin-top: 150px;
+
+  border-radius: 10px;
+}
+
+.close {
+  float: right;
+
+  font-size: 25px;
+
+  cursor: pointer;
+}
+
+.dashboard {
+  background-color: white;
+
+  width: 400px;
+
+  padding: 20px;
+
+  margin: auto;
+
+  margin-top: 50px;
+
+  text-align: center;
+}
+
+.tracking {
+  background-color: white;
+
+  width: 500px;
+
+  padding: 20px;
+
+  margin: auto;
+
+  margin-top: 50px;
+}
+
+.stok {
+  background-color: white;
+
+  width: 800px;
+
+  padding: 20px;
+
+  margin: auto;
+
+  margin-top: 50px;
+}
+
+input {
+  width: 90%;
+
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th {
+  background-color: lightgray;
+}
+
+.modal {
+  display: none;
+
+  position: fixed;
+
+  left: 0;
+
+  top: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.isi-modal {
+  background-color: white;
+
+  width: 300px;
+
+  padding: 20px;
+
+  margin: auto;
+
+  margin-top: 100px;
+}
+.dashboard-box {
+  background-color: white;
+
+  width: 600px;
+
+  padding: 30px;
+
+  margin: auto;
+
+  margin-top: 50px;
+
+  border-radius: 15px;
+
+  text-align: center;
+
+  box-shadow: 0px 0px 15px gray;
+}
+
+.menu-btn {
+  width: 90%;
+
+  padding: 12px;
+
+  background-color: #007bff;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
+
+.menu-btn:hover {
+  background-color: #0056b3;
+}
+
+.btn-cari {
+  background-color: green;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.btn-cari:hover {
+  background-color: darkgreen;
+}
+
+#hasil {
+  background-color: #f1f1f1;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  text-align: left;
+}
+
+/* buat hasil traking */
+.tracking-box {
+  background-color: white;
+
+  padding: 20px;
+
+  border-radius: 10px;
+}
+
+.progress {
+  width: 100%;
+
+  background-color: #ddd;
+
+  border-radius: 10px;
+}
+
+.progress-bar {
+  width: 80%;
+
+  background-color: green;
+
+  color: white;
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #005baa;
+
+  color: white;
+
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+
+  background-color: #f5f5f5;
+}
+
+/* Timeline traking */
+.timeline {
+  margin-top: 20px;
+
+  margin-left: 20px;
+}
+
+.timeline-item {
+  display: flex;
+
+  position: relative;
+
+  margin-bottom: 20px;
+}
+
+.circle {
+  width: 15px;
+
+  height: 15px;
+
+  background-color: #005baa;
+
+  border-radius: 50%;
+
+  margin-right: 15px;
+
+  position: relative;
+}
+
+.circle::after {
+  content: "";
+
+  width: 3px;
+
+  height: 50px;
+
+  background-color: gray;
+
+  position: absolute;
+
+  top: 15px;
+
+  left: 6px;
+}
+
+.timeline-item:last-child .circle::after {
+  display: none;
+}
+
+.timeline-content {
+  background-color: #f5f5f5;
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  width: 100%;
+}
+
+/* Kartu box buku */
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  width: 250px;
+  background-color: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 10px;
+}
+
+.card img {
+  width: 100%;
+
+  border-radius: 10px;
+}
+
+.nama-barang {
+  font-size: 22px;
+
+  font-weight: bold;
+
+  margin-top: 10px;
+
+  color: #005baa;
+}
+
+.stok-bg {
+  display: inline-block;
+
+  background-color: #28a745;
+
+  color: white;
+
+  padding: 5px 10px;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+
+  margin-top: 10px;
+}
+
+/* BUTTON PLUS */
+
+.btn-plus {
+  position: fixed;
+
+  right: 30px;
+
+  bottom: 30px;
+
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 50%;
+
+  border: none;
+
+  background-color: #005baa;
+
+  color: white;
+
+  font-size: 35px;
+
+  cursor: pointer;
+}
+
+/* POPUP */
+
+.popup {
+  display: none;
+
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* popup buat nambah buku */
+.popup-content {
+  background-color: white;
+
+  width: 300px;
+
+  margin: 100px auto;
+
+  padding: 20px;
+
+  border-radius: 10px;
+}
+
+.btn-close {
+  background-color: red;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px;
+
+  cursor: pointer;
+}
